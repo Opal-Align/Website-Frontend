@@ -9,6 +9,7 @@ import HomePageLayout from "./components/HomePageLayout";
 const PrivacyPolicy = lazy(() => import("./components/PrivacyPolicy"));
 const SMSOptIn = lazy(() => import("./components/SMSOptIn"));
 const SecurityCommitments = lazy(() => import("./components/SecurityCommitments"));
+const Careers = lazy(() => import("./components/Careers"));
 const ContactUsRoute = lazy(() => import("./components/ContactUsRoute"));
 
 function RouteFallback() {
@@ -24,6 +25,7 @@ function App() {
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/sms-opt-in" element={<SMSOptIn />} />
           <Route path="/security" element={<SecurityCommitments />} />
+          <Route path="/careers" element={<Careers />} />
           <Route path="/contact-us" element={<ContactUsRoute />} />
         </Routes>
       </Suspense>
