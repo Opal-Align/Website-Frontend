@@ -296,6 +296,16 @@ export default function Footer() {
             >
               Security
             </a>
+            <span style={{ ...gradientText, opacity: 0.35 }}>|</span>
+            <a
+              href="/careers"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ ...gradientText, opacity: 0.55 }}
+              className="hover:opacity-80 transition-opacity"
+            >
+              Careers
+            </a>
           </div>
 
         </div>
