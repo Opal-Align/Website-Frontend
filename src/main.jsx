@@ -1,5 +1,5 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import heroPoster from "./assets/hero-assets/opal-vignette-poster.jpg";
@@ -22,8 +22,16 @@ function preloadImage(href, { fetchPriority = "high" } = {}) {
 preloadImage(heroPoster, { fetchPriority: "high" });
 preloadImage(navLogo, { fetchPriority: "high" });
 
-createRoot(document.getElementById("root")).render(
+const rootElement = document.getElementById("root");
+const app = (
   <StrictMode>
     <App />
-  </StrictMode>,
+  </StrictMode>
 );
+
+/* Pages listed under `prerender` in seo/routes.js ship with server-rendered markup. */
+if (rootElement.hasChildNodes()) {
+  hydrateRoot(rootElement, app);
+} else {
+  createRoot(rootElement).render(app);
+}

@@ -537,6 +537,8 @@ export default function ScrollHero() {
                 <img
                   src={opalLogo}
                   alt="OPAL"
+                  width={26302}
+                  height={9966}
                   className="hero-logo object-contain select-none pointer-events-none"
                   style={{
                     filter: "brightness(0) invert(1) drop-shadow(0 8px 30px rgba(255,255,255,0.18))",

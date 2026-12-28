@@ -17,20 +17,27 @@ function RouteFallback() {
   return <div aria-hidden className="min-h-screen bg-[#0a0a0a]" />;
 }
 
+/* Shared with src/entry-server.jsx so prerendered pages hydrate against the same tree. */
+export function AppRoutes() {
+  return (
+    <Suspense fallback={<RouteFallback />}>
+      <Routes>
+        <Route path="/" element={<HomePageLayout />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-of-service" element={<TermsOfService />} />
+        <Route path="/sms-opt-in" element={<SMSOptIn />} />
+        <Route path="/security" element={<SecurityCommitments />} />
+        <Route path="/careers" element={<Careers />} />
+        <Route path="/contact-us" element={<ContactUsRoute />} />
+      </Routes>
+    </Suspense>
+  );
+}
+
 function App() {
   return (
     <BrowserRouter>
-      <Suspense fallback={<RouteFallback />}>
-        <Routes>
-          <Route path="/" element={<HomePageLayout />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/terms-of-service" element={<TermsOfService />} />
-          <Route path="/sms-opt-in" element={<SMSOptIn />} />
-          <Route path="/security" element={<SecurityCommitments />} />
-          <Route path="/careers" element={<Careers />} />
-          <Route path="/contact-us" element={<ContactUsRoute />} />
-        </Routes>
-      </Suspense>
+      <AppRoutes />
     </BrowserRouter>
   );
 }

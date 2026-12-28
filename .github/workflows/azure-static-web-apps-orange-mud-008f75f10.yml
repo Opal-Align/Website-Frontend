@@ -59,9 +59,10 @@ jobs:
         run: |
           jq '.globalHeaders["x-robots-tag"] = "noindex, nofollow"' .deployment/staticwebapp.config.json > .deployment/swa.tmp.json
           mv .deployment/swa.tmp.json .deployment/staticwebapp.config.json
-          sed -i 's/<meta name="robots" content="index, follow" \/>/<meta name="robots" content="noindex, nofollow" \/>/' .deployment/index.html
+          find .deployment -name '*.html' -exec sed -i -E 's/<meta name="robots" content="[^"]*" \/>/<meta name="robots" content="noindex, nofollow" \/>/' {} +
           grep -q 'noindex, nofollow' .deployment/staticwebapp.config.json
-          grep -q 'content="noindex, nofollow"' .deployment/index.html
+          missing=$(grep -rL 'content="noindex, nofollow"' --include='*.html' .deployment || true)
+          test -z "$missing" || { echo "Missing noindex in: $missing"; exit 1; }
       
       - name: Build And Deploy
         id: builddeploy

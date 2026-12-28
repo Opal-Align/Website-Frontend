@@ -14,8 +14,8 @@ OPAL (also called OPAL gOS, the Guided Operating System) is built by OPAL Align.
 ## Results
 
 - $1M+ recovered revenue in less than 6 months across 70+ practices
-- 200K+ patient communications triggered (texts, emails, and letters)
-- 50K+ staff hours saved
+- 200K patient communications triggered (texts, emails, and letters)
+- 50K staff hours saved
 - 0 new hires required
 
 ## Integrations
@@ -35,8 +35,9 @@ Used by dental groups including Marquee Dental Partners, The Smile Express, and 
 - [Careers](https://www.opalalign.com/careers)
 - [Terms of service](https://www.opalalign.com/terms-of-service)
 - [Privacy policy](https://www.opalalign.com/privacy-policy)
+- [SMS opt in](https://www.opalalign.com/sms-opt-in): Opt in to SMS messages and appointment reminders
 
 ## Contact
 
-- Email: connect@opalgos.com
+- Email: admin@opalalign.com
 - Phone: +1-877-996-6725
