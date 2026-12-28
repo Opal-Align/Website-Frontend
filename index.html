@@ -13,7 +13,7 @@
     />
     <meta
       name="description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
     <meta
       name="keywords"
@@ -32,7 +32,7 @@
     />
     <meta
       property="og:description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
     <meta property="og:image" content="https://www.opalalign.com/opal-gos.png" />
     <meta property="og:site_name" content="OPAL" />
@@ -46,7 +46,7 @@
     />
     <meta
       property="twitter:description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
     <meta property="twitter:image" content="https://www.opalalign.com/opal-gos.png" />
 
@@ -66,27 +66,59 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "OPAL",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": "Guided operating system for healthcare practices that unifies financial, clinical, and administrative data into one intuitive system.",
-        "provider": {
-          "@type": "Organization",
-          "name": "OPAL Align",
-          "url": "https://www.opalalign.com",
-          "contactPoint": {
-            "@type": "ContactPoint",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.opalalign.com/#organization",
+            "name": "OPAL Align",
+            "alternateName": ["OPAL", "OPAL gOS"],
+            "url": "https://www.opalalign.com/",
+            "logo": "https://www.opalalign.com/opal-gos.png",
+            "email": "connect@opalgos.com",
             "telephone": "+1-877-996-6725",
-            "contactType": "Customer Service",
-            "email": "connect@opalgos.com"
+            "sameAs": [
+              "https://www.linkedin.com/company/opal-gos/",
+              "https://www.instagram.com/opal_gos/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+1-877-996-6725",
+              "email": "connect@opalgos.com",
+              "contactType": "sales",
+              "areaServed": "US",
+              "availableLanguage": "English"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.opalalign.com/#website",
+            "url": "https://www.opalalign.com/",
+            "name": "OPAL",
+            "publisher": { "@id": "https://www.opalalign.com/#organization" },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://www.opalalign.com/#software",
+            "name": "OPAL",
+            "url": "https://www.opalalign.com/",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Dental practice revenue recovery",
+            "operatingSystem": "Web",
+            "description": "OPAL is revenue-recovery software for dental practices and DSOs. It connects to the practice management system a practice already uses and automatically rebooks no-shows, recalls overdue patients, follows up on unscheduled treatment, collects open balances, and handles patient communication, with no new hires.",
+            "featureList": [
+              "Rebook no-shows and patients with no future appointments",
+              "Recall and reappoint patients not seen in months to years",
+              "Attribute ad spend to patient visits",
+              "Reach patients with overdue treatment",
+              "Procedure-based patient communications and reminders",
+              "Aged balances grouped, ranked, and worked until paid",
+              "Reminders for open balances before the next visit",
+              "Real-time patient messaging and team task assignment"
+            ],
+            "publisher": { "@id": "https://www.opalalign.com/#organization" }
           }
-        }
+        ]
       }
     </script>
     <script>
@@ -170,7 +202,10 @@
         </header>
         <main>
           <h1>Recover Revenue. Maximize Margins. Zero new hires.</h1>
-          <p>OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires.</p>
+          <section>
+            <h2>What is OPAL?</h2>
+            <p>OPAL is revenue-recovery software for dental practices and DSOs. It connects to the practice management system you already use, such as Dentrix, Eaglesoft, or Open Dental, and works through your patient and billing data automatically: it rebooks no-shows, recalls overdue patients, follows up on unscheduled treatment, collects open balances, and handles patient messaging. Practices recover lost revenue and improve margins without hiring more staff.</p>
+          </section>
 
           <section>
             <h2>The Problem</h2>

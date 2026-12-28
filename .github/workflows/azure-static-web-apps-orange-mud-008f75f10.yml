@@ -51,6 +51,17 @@ jobs:
           mkdir -p .deployment
           cp -r dist/* .deployment/ 2>/dev/null || true
           cp dist/staticwebapp.config.json .deployment/ 2>/dev/null || cp staticwebapp.config.json .deployment/ 2>/dev/null || true
+
+      # Only production (main) should be indexed; develop and PR previews would
+      # otherwise compete with www.opalalign.com in search and AI results.
+      - name: Mark preview environments noindex
+        if: github.ref_name != 'main'
+        run: |
+          jq '.globalHeaders["x-robots-tag"] = "noindex, nofollow"' .deployment/staticwebapp.config.json > .deployment/swa.tmp.json
+          mv .deployment/swa.tmp.json .deployment/staticwebapp.config.json
+          sed -i 's/<meta name="robots" content="index, follow" \/>/<meta name="robots" content="noindex, nofollow" \/>/' .deployment/index.html
+          grep -q 'noindex, nofollow' .deployment/staticwebapp.config.json
+          grep -q 'content="noindex, nofollow"' .deployment/index.html
       
       - name: Build And Deploy
         id: builddeploy

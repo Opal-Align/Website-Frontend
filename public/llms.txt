@@ -1,0 +1,39 @@
+# OPAL
+
+> OPAL is revenue-recovery software for dental practices and DSOs. It connects to the practice management system a practice already uses and automatically recovers lost revenue, with no new hires.
+
+OPAL (also called OPAL gOS, the Guided Operating System) is built by OPAL Align. It reads a practice's scheduling, treatment, and billing data and acts on it automatically: rebooking no-shows, recalling overdue patients, following up on unscheduled treatment, collecting open balances, and handling patient communication.
+
+## What OPAL does
+
+- **Schedule: Keep the schedule full.** Rebooks no-shows and patients with no future appointments, recalls and reappoints patients not seen in months to years, and attributes ad spend to patient visits.
+- **Produce: Convert missed treatments into visits.** Reaches patients with overdue treatment, targets patients with procedure-based communications and reminders, and runs custom campaigns and promotions.
+- **Collect: No balances overlooked.** Groups, ranks, and works aged balances until paid, reminds patients of open balances before their next visit, and pursues balances missed at checkout.
+- **Relay: Patient and practice communications.** Real-time patient messaging, schedule requests, campaigns and promotions, and task assignment across teams from escalations to follow-ups.
+
+## Results
+
+- $1M+ recovered revenue in less than 6 months across 70+ practices
+- 200K+ patient communications triggered (texts, emails, and letters)
+- 50K+ staff hours saved
+- 0 new hires required
+
+## Integrations
+
+OPAL connects to existing practice management systems, including Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Denticon, Curve, CareStack, Cloud 9, Dentimax, and Dolphin.
+
+## Customers
+
+Used by dental groups including Marquee Dental Partners, The Smile Express, and Nova Dental.
+
+## Links
+
+- [Home](https://www.opalalign.com/): Product overview
+- [Contact us](https://www.opalalign.com/contact-us): Talk to the OPAL team
+- [Book a demo](https://calendly.com/opalgos/opal-connect-call): Schedule a call
+- [Privacy policy](https://www.opalalign.com/privacy-policy)
+
+## Contact
+
+- Email: connect@opalgos.com
+- Phone: +1-877-996-6725
