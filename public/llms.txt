@@ -31,6 +31,9 @@ Used by dental groups including Marquee Dental Partners, The Smile Express, and 
 - [Home](https://www.opalalign.com/): Product overview
 - [Contact us](https://www.opalalign.com/contact-us): Talk to the OPAL team
 - [Book a demo](https://calendly.com/opalgos/opal-connect-call): Schedule a call
+- [Security](https://www.opalalign.com/security): How OPAL protects practice and patient data
+- [Careers](https://www.opalalign.com/careers)
+- [Terms of service](https://www.opalalign.com/terms-of-service)
 - [Privacy policy](https://www.opalalign.com/privacy-policy)
 
 ## Contact

@@ -14,7 +14,10 @@
     },
     { "route": "/contact-us", "rewrite": "/index.html" },
     { "route": "/privacy-policy", "rewrite": "/index.html" },
-    { "route": "/sms-opt-in", "rewrite": "/index.html" }
+    { "route": "/sms-opt-in", "rewrite": "/index.html" },
+    { "route": "/terms-of-service", "rewrite": "/index.html" },
+    { "route": "/security", "rewrite": "/index.html" },
+    { "route": "/careers", "rewrite": "/index.html" }
   ],
 
   "responseOverrides": {
