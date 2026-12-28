@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://opalgos.com/sitemap.xml
+Sitemap: https://www.opalalign.com/sitemap.xml
