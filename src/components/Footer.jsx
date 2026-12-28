@@ -254,6 +254,8 @@ export default function Footer() {
             <img
               src={opalLogo}
               alt="OPAL"
+              width={1200}
+              height={414}
               className="h-6 md:h-8 w-auto object-contain ft-logo-glow"
             />
           </div>

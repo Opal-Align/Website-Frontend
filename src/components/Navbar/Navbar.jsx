@@ -207,6 +207,8 @@ export default function Navbar() {
               <img
                 src={opalGosLogo}
                 alt="OPAL gOS"
+                width={28}
+                height={28}
                 className="nav-logo-glow h-7 w-auto select-none"
                 fetchPriority="high"
                 decoding="async"
@@ -248,6 +250,8 @@ export default function Navbar() {
             <img
               src={opalGosLogo}
               alt="OPAL gOS"
+              width={28}
+              height={28}
               className="nav-logo-glow h-7 w-auto select-none"
               fetchPriority="high"
               decoding="async"

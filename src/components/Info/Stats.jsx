@@ -738,6 +738,8 @@ const CLIENT_LOGOS = [
   {
     src: marqueeLogo,
     alt: "Marquee Dental Partners",
+    width: 22827,
+    height: 4351,
     border: "rgba(34,211,238,0.55)",
     borderIdle: "rgba(34,211,238,0.28)",
     background: "linear-gradient(145deg, rgba(34,211,238,0.16), rgba(251,146,60,0.08))",
@@ -748,6 +750,8 @@ const CLIENT_LOGOS = [
   {
     src: smileExpressLogo,
     alt: "The Smile Express",
+    width: 1620,
+    height: 509,
     border: "rgba(232,185,35,0.6)",
     borderIdle: "rgba(232,185,35,0.32)",
     background: "linear-gradient(145deg, rgba(232,185,35,0.18), rgba(34,139,60,0.10))",
@@ -758,6 +762,8 @@ const CLIENT_LOGOS = [
   {
     src: novaDentalLogo,
     alt: "Nova Dental",
+    width: 1948,
+    height: 706,
     border: "rgba(59,130,246,0.6)",
     borderIdle: "rgba(59,130,246,0.32)",
     background: "linear-gradient(145deg, rgba(37,99,235,0.18), rgba(185,50,50,0.10))",
@@ -814,6 +820,8 @@ function ClientBadge({ defaultActive = false, playing = false }) {
             key={logo.alt}
             src={logo.src}
             alt={logo.alt}
+            width={logo.width}
+            height={logo.height}
             className="st-logo-img"
             initial={reduceMotion ? false : { y: "120%", x: "-50%", opacity: 0 }}
             animate={{ y: "0%", x: "-50%", opacity: 1 }}
