@@ -13,7 +13,7 @@
     />
     <meta
       name="description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
     <meta
       name="keywords"
@@ -25,33 +25,33 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://opalgos.com/" />
+    <meta property="og:url" content="https://www.opalalign.com/" />
     <meta
       property="og:title"
       content="OPAL - THE Guided Operating System for Provider Practices"
     />
     <meta
       property="og:description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
-    <meta property="og:image" content="https://opalgos.com/opal-gos.png" />
+    <meta property="og:image" content="https://www.opalalign.com/opal-gos.png" />
     <meta property="og:site_name" content="OPAL" />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://opalgos.com/" />
+    <meta property="twitter:url" content="https://www.opalalign.com/" />
     <meta
       property="twitter:title"
       content="OPAL - THE Guided Operating System for Provider Practices"
     />
     <meta
       property="twitter:description"
-      content="OPAL connects to your practice management system, recovers revenue automatically, and maximizes margins with no new hires."
+      content="OPAL is revenue-recovery software for dental practices. It connects to your practice management system and recovers revenue automatically, with no new hires."
     />
-    <meta property="twitter:image" content="https://opalgos.com/opal-gos.png" />
+    <meta property="twitter:image" content="https://www.opalalign.com/opal-gos.png" />
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://opalgos.com/" />
+    <link rel="canonical" href="https://www.opalalign.com/" />
 
     <!-- Preconnect for fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -66,27 +66,59 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "OPAL",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "description": "Guided operating system for healthcare practices that unifies financial, clinical, and administrative data into one intuitive system.",
-        "provider": {
-          "@type": "Organization",
-          "name": "OPAL Align",
-          "url": "https://opalalign.com",
-          "contactPoint": {
-            "@type": "ContactPoint",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.opalalign.com/#organization",
+            "name": "OPAL Align",
+            "alternateName": ["OPAL", "OPAL gOS"],
+            "url": "https://www.opalalign.com/",
+            "logo": "https://www.opalalign.com/opal-gos.png",
+            "email": "connect@opalgos.com",
             "telephone": "+1-877-996-6725",
-            "contactType": "Customer Service",
-            "email": "connect@opalgos.com"
+            "sameAs": [
+              "https://www.linkedin.com/company/opal-gos/",
+              "https://www.instagram.com/opal_gos/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+1-877-996-6725",
+              "email": "connect@opalgos.com",
+              "contactType": "sales",
+              "areaServed": "US",
+              "availableLanguage": "English"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.opalalign.com/#website",
+            "url": "https://www.opalalign.com/",
+            "name": "OPAL",
+            "publisher": { "@id": "https://www.opalalign.com/#organization" },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://www.opalalign.com/#software",
+            "name": "OPAL",
+            "url": "https://www.opalalign.com/",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Dental practice revenue recovery",
+            "operatingSystem": "Web",
+            "description": "OPAL is revenue-recovery software for dental practices and DSOs. It connects to the practice management system a practice already uses and automatically rebooks no-shows, recalls overdue patients, follows up on unscheduled treatment, collects open balances, and handles patient communication, with no new hires.",
+            "featureList": [
+              "Rebook no-shows and patients with no future appointments",
+              "Recall and reappoint patients not seen in months to years",
+              "Attribute ad spend to patient visits",
+              "Reach patients with overdue treatment",
+              "Procedure-based patient communications and reminders",
+              "Aged balances grouped, ranked, and worked until paid",
+              "Reminders for open balances before the next visit",
+              "Real-time patient messaging and team task assignment"
+            ],
+            "publisher": { "@id": "https://www.opalalign.com/#organization" }
           }
-        }
+        ]
       }
     </script>
     <script>
@@ -103,9 +135,148 @@
       }
       initApollo();
     </script>
+    <!-- Apollo script begin -->
+    <!-- <script>
+      (function initApolloInbound() {
+        var TIMEOUT_MS = 15000;
+        var timeoutId;
+        var style = document.createElement("style");
+        style.id = "apollo-form-prehide-css";
+        style.textContent =
+          'form:has(input[type="email" i]),form:has(input[name="opal-dx-email" i]),.hs-form-iframe{position:relative!important}form:has(input[type="email" i])::before,form:has(input[name="opal-dx-email" i])::before,.hs-form-iframe::before{content:"";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:50px;height:50px;margin:auto;border:2.5px solid #e1e1e1;border-top:2.5px solid #9ea3a6;border-radius:50%;animation:spin 1s linear infinite;background-color:transparent;pointer-events:auto;z-index:999999;opacity:1}form:has(input[type="email" i]) *,form:has(input[name="opal-dx-email" i]) *,.hs-form-iframe *{opacity:0!important;user-select:none!important;pointer-events:none!important}@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}';
+        (document.head || document.documentElement).appendChild(style);
+        function cleanup() {
+          var styleEl = document.getElementById("apollo-form-prehide-css");
+          if (styleEl) styleEl.remove();
+          if (timeoutId) clearTimeout(timeoutId);
+        }
+        timeoutId = setTimeout(function () {
+          console.warn(
+            "[Apollo] Form enrichment timeout after 5s - revealing forms. Check network and console for errors.",
+          );
+          cleanup();
+        }, TIMEOUT_MS);
+        var nocache = Math.random().toString(36).substring(7);
+        var script = document.createElement("script");
+        script.src = "https://assets.apollo.io/js/apollo-inbound.js?nocache=" + nocache;
+        script.defer = true;
+        script.onerror = function () {
+          console.error("[Apollo] Failed to load form enrichment script");
+          cleanup();
+        };
+        script.onload = function () {
+          try {
+            window.ApolloInbound.formEnrichment.init({
+              appId: "6ae2331b15660d001c2e2c3b",
+              onReady: function () {
+                cleanup();
+              },
+              onError: function (err) {
+                console.error("[Apollo] Form enrichment init error:", err);
+                cleanup();
+              },
+            });
+          } catch (err) {
+            console.error("[Apollo] Error initializing form enrichment:", err);
+            cleanup();
+          }
+        };
+        document.head.appendChild(script);
+      })();
+    </script> -->
+    <!-- Apollo script end -->
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Readable by crawlers that don't run JavaScript; React replaces it on load. -->
+      <div style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0;">
+        <header>
+          <a href="/">OPAL</a>
+          <nav aria-label="Primary">
+            <a href="/#problem">The Problem</a>
+            <a href="/#platform">The Platform</a>
+            <a href="/#impact">Impact</a>
+            <a href="/#stack">Partners</a>
+            <a href="/contact-us">Contact</a>
+          </nav>
+        </header>
+        <main>
+          <h1>Recover Revenue. Maximize Margins. Zero new hires.</h1>
+          <section>
+            <h2>What is OPAL?</h2>
+            <p>OPAL is revenue-recovery software for dental practices and DSOs. It connects to the practice management system you already use, such as Dentrix, Eaglesoft, or Open Dental, and works through your patient and billing data automatically: it rebooks no-shows, recalls overdue patients, follows up on unscheduled treatment, collects open balances, and handles patient messaging. Practices recover lost revenue and improve margins without hiring more staff.</p>
+          </section>
+
+          <section>
+            <h2>The Problem</h2>
+            <p>Your practice is leaking revenue. You just can't see where.</p>
+            <p>Your practice billed it. Your A/R aged it into oblivion.</p>
+            <p>Your practice isn't losing patients. It's losing touch with them.</p>
+            <p>Your practice has capacity. Your demand says otherwise.</p>
+          </section>
+
+          <section>
+            <h2>The Guided Operating System</h2>
+            <h3>Schedule: Keep the schedule full</h3>
+            <ul>
+              <li>Rebook no-shows &amp; patients with no future appointments</li>
+              <li>Recall &amp; reappoint patients not seen in months to years</li>
+              <li>Attribute ad spend to patients visits</li>
+            </ul>
+            <h3>Produce: Convert missed treatments into visits</h3>
+            <ul>
+              <li>Reach patients with overdue treatment</li>
+              <li>Target patients with procedure-based communications &amp; reminders</li>
+              <li>Increase visits with custom campaigns &amp; promotions</li>
+            </ul>
+            <h3>Collect: No balances overlooked</h3>
+            <ul>
+              <li>Aged balances grouped, ranked, &amp; worked until paid</li>
+              <li>Remind patients of open balances before their next visit</li>
+              <li>Pursue balances missed at checkout</li>
+            </ul>
+            <h3>Relay: Patients &amp; practice communications</h3>
+            <ul>
+              <li>Message patients in real time</li>
+              <li>Manage schedule requests, campaigns &amp; promotions</li>
+              <li>Assign tasks across teams from escalations to follow-ups</li>
+            </ul>
+            <a href="https://calendly.com/opalgos/opal-connect-call">Book a Demo</a>
+          </section>
+
+          <section>
+            <h2>OPAL in Action</h2>
+            <p>Trusted by Marquee Dental Partners, The Smile Express, and Nova Dental.</p>
+            <ul>
+              <li>$1M+ Recovered Revenue in less than 6 months for 70+ practices.</li>
+              <li>200K Communications Triggered: volume of texts, emails, and letters impossible to achieve by a human workforce.</li>
+              <li>50K Hours Saved: eliminates human capital needed to accelerate revenue recovery at scale.</li>
+              <li>0 New Hires: existing teams became exponentially more effective without adding headcount.</li>
+            </ul>
+            <p>We deliver Realtime Operational Impact.</p>
+          </section>
+
+          <section>
+            <h2>Stay where you are. OPAL plugs right in.</h2>
+            <p>Works with Dentrix, Dentrix Ascend, Eaglesoft, Open Dental, Denticon, Curve, CareStack, Cloud 9, Dentimax, and Dolphin.</p>
+          </section>
+
+          <section>
+            <h2>Your next step</h2>
+            <a href="/contact-us">Contact us</a>
+          </section>
+        </main>
+        <footer>
+          <a href="/security">Security</a>
+          <a href="/careers">Careers</a>
+          <a href="/terms-of-service">Terms of Service</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/sms-opt-in">SMS Opt In</a>
+          <a href="mailto:connect@opalgos.com">connect@opalgos.com</a>
+          <a href="tel:+18779966725">+1-877-996-6725</a>
+        </footer>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
