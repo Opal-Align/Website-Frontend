@@ -1,0 +1,21 @@
+{
+  "name": "OPAL Align",
+  "short_name": "OPAL",
+  "description": "Dental practice revenue recovery software.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/opal-gos.png",
+      "sizes": "4167x4167",
+      "type": "image/png"
+    }
+  ]
+}

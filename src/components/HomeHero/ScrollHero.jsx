@@ -581,14 +581,11 @@ export default function ScrollHero() {
                 <div className="tv-overlay tv-roll pointer-events-none" />
               </div>
 
-              <p className="hero-caption font-['Montserrat'] font-light text-white/55 text-[clamp(0.9rem,1.4vw,1.15rem)] tracking-[0.06em]">
+              <h1 className="hero-caption font-['Montserrat'] font-light text-white/55 text-[clamp(0.9rem,1.4vw,1.15rem)] tracking-[0.06em]">
               OPAL Drives & Recovers Revenue with <br/><strong className="font-bold text-white/90">No New Hires</strong>.
-              </p>
+              </h1>
             </div>
           </div>
-
-          {/* Keep the headline for SEO / screen readers */}
-          <h1 className="sr-only">Recover Revenue. Maximize Margins. Zero new hires.</h1>
 
         </div>
       </section>

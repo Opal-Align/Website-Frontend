@@ -176,6 +176,7 @@ export default function Footer() {
       <div className="ft-contact-row">
         <a
           href="tel:8779966725"
+          aria-label="Call 877-996-6725 (OPAL)"
           className="flex items-center gap-2.5 text-sm md:text-base transition-opacity hover:opacity-75"
         >
           <MdCall className="w-4 h-4 md:w-5 md:h-5 shrink-0" style={{ color: "#fff" }} />
@@ -192,6 +193,7 @@ export default function Footer() {
 
         <a
           href="mailto:connect@opalgos.com "
+          aria-label="Email connect@opalgos.com"
           className="flex items-center gap-2.5 text-sm md:text-base transition-opacity hover:opacity-75"
         >
           <MdEmail className="w-4 h-4 md:w-5 md:h-5 shrink-0" style={{ color: "#fff" }} />
@@ -210,6 +212,7 @@ export default function Footer() {
           href="https://www.instagram.com/opal_gos/"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="OPAL on Instagram"
           className="flex items-center gap-2.5 text-sm md:text-base transition-opacity hover:opacity-75"
         >
           <span style={whiteMaskIcon(instagramIcon, "1.05rem")} />
@@ -228,6 +231,7 @@ export default function Footer() {
           href="https://www.linkedin.com/company/opal-gos/"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="OPAL on LinkedIn"
           className="flex items-center gap-2.5 text-sm md:text-base transition-opacity hover:opacity-75"
         >
           <span style={whiteMaskIcon(linkedinIcon, "1.05rem")} />
